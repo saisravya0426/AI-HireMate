@@ -51,6 +51,17 @@ The platform consists of three main components:
 2. **Backend:** Handles application APIs and server-side operations.
 3. **AI Service:** Supports dynamic question generation and AI-related processing.
 
+
+## 🏗️ Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[React Frontend] --> B[Node.js Backend]
+    B --> C[Python AI Service]
+    B --> D[(PostgreSQL Database)]
+```
+
+
 ## 📸 Screenshots
 
 ![Dashboard](screenshots/dashboard.png)
